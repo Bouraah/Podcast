@@ -1,0 +1,78 @@
+body {
+  display: grid;
+  grid-template-areas:
+    "head head"
+    "navi navi"
+    "haupt side"
+    "footer footer";
+  grid-template-columns: auto 25%;
+}
+
+header {
+  grid-area: head;
+}
+
+nav {
+  grid-area: navi;
+}
+
+main {
+  grid-area: haupt;
+}
+
+aside {
+  grid-area: side;
+  width: initial;
+}
+
+footer {
+  grid-area: footer;
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    grid-template-areas:
+      "head"
+      "navi"
+      "haupt"
+      "side"
+      "footer";
+    grid-template-columns: auto;
+  }
+}
+
+/* Geschachteltes Grid fuer Detailseite zu einem Podcast */
+
+#pcdetailmain {
+  display: grid;
+  grid-template-areas:
+    "titel titel"
+    "infos bild"
+    "liste liste";
+}
+
+#pcdetailmain > h2 {
+  grid-area: titel;
+}
+
+#pclogo {
+  grid-area: bild;
+}
+
+#pcinfos {
+  grid-area: infos;
+}
+
+#pcepisodes {
+  grid-area: liste;
+}
+
+@media screen and (max-width: 480px) {
+  #pcdetailmain {
+    grid-template-areas:
+      "titel"
+      "infos"
+      "liste"
+      "bild";
+  }
+}

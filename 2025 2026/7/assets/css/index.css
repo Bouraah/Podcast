@@ -1,0 +1,15 @@
+.kachelcontainer {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.kachel {
+  display: flex;
+  flex-direction: column;
+  margin: 5px;
+  width: 200px;
+}
+
+.kachel a img {
+  margin-bottom: 3px;
+}

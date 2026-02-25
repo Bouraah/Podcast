@@ -1,0 +1,11 @@
+#maincontainer {
+  display: flex;
+}
+
+main {
+  flex: 4 1 70%;
+}
+
+aside {
+  flex: 1 2 30%;
+}

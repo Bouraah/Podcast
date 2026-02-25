@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+ <meta charset="UTF-8" />
+  <title>Neuen Podcast hinzufügen</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/forms.css">
+<link rel="stylesheet" href="assets/css/grid.css">
+
+</head>
+
+
+<body>
+  <header>
+    <img src="assets/img/Taw Podcast.png" alt="Podcast Logo" width="100" />
+    <h1>Neuen Podcast hinzufügen</h1>
+  </header>
+<nav class="nav">
+  <a href="index.html">Abonnierte Podcasts</a>
+  <a href="index2.html">Abonnierte Podcasts (Kacheln)</a>
+  <a href="newPodcast.html">Podcast hinzufügen</a>
+
+  <div class="dropdown">
+    <button class="dropbtn" type="button">Details ▾</button>
+    <div class="dropdown-content">
+      <a href="podcast.html">Details zu einem beliebigen Podcast</a>
+      <a href="episode.html">Details zu einer beliebigen Episode</a>
+    </div>
+  </div>
+</nav>
+
+<div id="maincontainer">
+  <main>
+    <form method="post" action="https://edu.inf.fh-dortmund.de/podcastService/testCreatePodcast.php">
+      <fieldset>
+        <legend>Verantwortliche Personen</legend>
+
+        <label for="pctitle" class="required" >Titel:</label><br />
+        <input type="text" id="pctitle" name="pctitle" required maxlength="100" pattern="[A-Z][^\ \n]{0,99}" placeholder="Ajras" /><br /><br />
+
+        <label for="pcdescription">Beschreibung:</label><br />
+        <textarea id="pcdescription" name="pcdescription" maxlength="500" placeholder="Kurze Inhaltsbeschreibung..."></textarea><br /><br />
+
+        <label for="pcauthors">Autor*innen (kommagetrennt):</label><br />
+        <input type="text" id="pcauthors" name="pcauthors" pattern="[^,]+(,[^,]+)*" placeholder="z.B.Max Mustermann" /><br /><br />
+
+        <label for="pcownername" class="required" >Name der Besitzer*in:</label><br />
+        <input type="text" id="pcownername" name="pcownername" required placeholder="z.B.Tim Wellmann" /><br /><br />
+
+        <label for="pcowneremail" class="required" >E-Mail der Besitzer*in:</label><br />
+        <input type="email" id="pcowneremail" name="pcowneremail" required placeholder="name@example.com" /><br /><br />
+
+        <label for="pccategories">Kategorien:</label><br />
+        <select id="pccategories" name="pccategories" multiple>
+          <option value="KI">Künstliche Intelligenz</option>
+          <option value="Islam">Der Islam </option>
+          <option value="Wissenschaft">Wissenschaft</option>
+        </select><br /><br />
+       </fieldset>
+        <fieldset>
+        <legend>Letztes Update</legend>
+        <label for="pclastupdatedate" class="required">Letztes Update (Datum):</label><br />
+        <input type="date" id="pclastupdatedate" name="pclastupdatedate" required min="2000-01-01" /><br /><br />
+
+        <label for="pclastupdatetime" class="required">Letztes Update (Uhrzeit):</label><br />
+        <input type="time" id="pclastupdatetime" name="pclastupdatetime" required /><br /><br />
+      </fieldset>
+
+      <input type="submit" value="Podcast Speichern" />
+    </form>
+  </main>
+</div>
+ <footer>
+      <small>
+        Podcast-Cover: Fanjan —
+        <a href="https://thmanyah.com/podcasts/fnjan" target="_blank"
+          >Quelle: Thmanyah</a
+        >
+        | Fahim —
+        <a
+          href="https://podcasts.apple.com/gb/podcast/%D9%81%D8%A7%D9%87%D9%85/id1657745574"
+          target="_blank"
+          >Quelle: Fahim Podcast</a
+        >
+        — nur für Lern- und Projektzwecke verwendet.
+      </small>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

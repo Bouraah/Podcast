@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <title>Liste der abonnierten Podcasts (Kachelansicht)</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/forms.css" />
+    <link rel="stylesheet" href="assets/css/flex.css" />
+    <link rel="stylesheet" href="assets/css/index.css" />
+  </head>
+  <body>
+    <header>
+      <img
+        id="logo"
+        src="https://live.staticflickr.com/89/276380754_3645af7cbe_b.jpg"
+        width="100"
+        height="100"
+        alt=""
+      />
+      <h1>Podcast-App</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Abonnierte Podcasts</a>
+      <a href="index2.html">Abonnierte Podcasts (Kacheln)</a>
+      <a href="podcast.html">Details zum Podcast</a>
+      <a href="episode.html">Details zur Episode</a>
+      <a href="newPodcast.html">Podcast hinzufügen</a>
+    </nav>
+
+    <div id="maincontainer">
+      <main>
+        <form
+          id="suchform"
+          method="get"
+          action="https://edu.inf.fh-dortmund.de/podcastService/testPodcastSearch.php"
+        >
+          <fieldset>
+            <legend>Podcast-Suche</legend>
+            <label
+              >Titel:
+              <input
+                name="pctitle"
+                maxlength="100"
+                pattern="[A-Z].*"
+                required
+              />
+            </label>
+            <input type="submit" value="Finden" />
+          </fieldset>
+        </form>
+
+        <h2>Meine Podcasts</h2>
+        <ul class="kachelcontainer">
+          <li class="kachel">
+            <a href="podcast.html">
+              <img
+                class="podcastbild"
+                width="200"
+                height="200"
+                src="https://images.podigee-cdn.net/0x,scNU2ohO7XLl8uVDdTrpfLBV61I4ICMK4eIOuuTKbUk4=/https://cdn.podigee.com/uploads/u20309/32fef1e4-065b-4db4-8ebd-5ff8f20aa688.jpg"
+                alt="Logo zum Podcast 'Die Wochendämmerung'"
+              />Die Wochendämmerung</a
+            >
+          </li>
+          <li class="kachel">
+            <a href="podcast.html">
+              <img
+                class="podcastbild"
+                width="200"
+                height="200"
+                src="https://workingdraft.de/wp-content/uploads/2020/11/tile-small.png"
+                alt="Logo zum Podcast 'Working Draft'"
+              />Working Draft</a
+            >
+          </li>
+          <li class="kachel">
+            <a href="podcast.html">
+              <img
+                class="podcastbild"
+                width="200"
+                height="200"
+                src="https://lagedernation.org/wp-content/blogs.dir/10/files/2020/06/apple_podcast_artwork_reverse.png"
+                alt="Logo zum Podcast 'Lage der Nation'"
+              />Lage der Nation</a
+            >
+          </li>
+          <li class="kachel">
+            <a href="podcast.html">
+              <img
+                class="podcastbild"
+                width="200"
+                height="200"
+                src="https://media.metaebene.me/media/lnp/lnp-logo-600x600.jpg"
+                alt="Logo zum Podcast 'Logbuch:Netzpolitik'"
+              />Logbuch:Netzpolitik</a
+            >
+          </li>
+        </ul>
+      </main>
+
+      <aside>
+        <h3>Neueste Episoden</h3>
+        <ul>
+          <li>
+            <strong>30.09.2022:</strong> <em>Die Wochendämmerung</em> -
+            Mobilisierung in Russland, Proteste im Iran, Gaspreisbremse hier und
+            Volksabstimmung in Kuba
+          </li>
+          <li>
+            <strong>20.09.2022:</strong> <em>Working Draft</em> - Working Draft
+            - Revision 541: Warum Rust?
+          </li>
+        </ul>
+      </aside>
+    </div>
+
+    <footer>
+      <small
+        >© by Jörg Svensson |
+        <a href="https://www.flickr.com/photos/36642717@N00/276380754"
+          >"podcaster_logo"</a
+        >
+        by
+        <a href="https://www.flickr.com/photos/36642717@N00"
+          >Adriano Gasparri</a
+        >
+        is licensed under
+        <a
+          href="https://creativecommons.org/licenses/by-sa/2.0/?ref=ccsearch&atype=html"
+          >CC BY-SA 2.0</a
+        ></small
+      >
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+/* Styling der Ueberschriften */
+
+h1,
+h2,
+h3 {
+  text-transform: uppercase;
+  color: slategrey;
+}
+
+h1::first-letter,
+h2::first-letter,
+h3::first-letter {
+  color: orange;
+  -webkit-text-stroke-width: 1.5px;
+  -webkit-text-stroke-color: #d35400;
+}
+
+/* Navigationselemente stylen */
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  background-color: rgba(222, 222, 222);
+  padding: 2px;
+}
+
+nav a {
+  border-radius: 2px;
+  border: 0;
+  background-color: #d35400;
+  color: white;
+  padding: 5px;
+  margin: 5px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #722f02;
+}
+
+nav a:focus {
+  background-color: #c86b2d;
+}
+
+/* Bereich mit Zusatzinfos farblich hervorheben */
+aside {
+  background-color: rgba(222, 222, 222, 0.3);
+  padding: 5px;
+  margin-top: 3px;
+  margin-bottom: 3em;
+  border: 1px solid slategrey;
+  border-radius: 2px;
+}
+
+aside h3 {
+  margin: 0;
+}
+
+/* Labels und legends fett darstellen */
+label,
+legend {
+  font-weight: bold;
+}
+
+/* Jede zweite Zeile und Kopf der Tabelle farblich markieren,
+   über id und Nachfahrenselektor sichern, dass nur die spezielle 
+   Tabelle so formatiert wird (auch über Klasse möglich) */
+#episodenTable tr:nth-of-type(even) {
+  background-color: lightgray;
+}
+
+#episodenTable thead {
+  background-color: slategrey;
+  color: white;
+}
+
+/* Schriftart global anpassen */
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Vor jedem E-Mail-Link einen Briefumschlag einbauen */
+[href^="mailto:"]::before {
+  content: "✉ ";
+  color: #d35400;
+  font-size: 1.3em;
+}
+
+/* Logo und titel nebeneinander positionieren 
+   (andere Mechanismen erlaubt)  */
+#logo {
+  position: relative;
+  top: 0px;
+}
+
+h1 {
+  position: relative;
+  top: -93px;
+  left: 110px;
+  width: 70%;
+}
+
+header {
+  height: 7em;
+}
+
+/* Footer fixieren */
+
+footer {
+  position: fixed;
+  bottom: 0px;
+  left: 0px;
+  width: 100%;
+  text-align: center;
+  background-color: rgba(222, 222, 222);
+}
+
+body {
+  padding-bottom: 1em;
+}

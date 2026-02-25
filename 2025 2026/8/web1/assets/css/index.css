@@ -1,0 +1,30 @@
+/* Kachelansicht sauber (GRID) */
+.kachelcontainer{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.kachel{
+  width: 220px;        /* einheitliche Kachelbreite */
+  margin: 0;           /* gap übernimmt Abstand */
+  text-align: center;
+}
+
+.kachel a{
+  text-decoration: none;
+  color: inherit;
+}
+
+.podcastbild{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto 10px;
+}

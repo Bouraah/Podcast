@@ -1,0 +1,100 @@
+/* Formularelemente stylen */
+
+input {
+  border: none;
+  border-bottom: 2px solid slategrey;
+  padding: 5px;
+}
+
+input:invalid {
+  border: none;
+  border-bottom: 2px solid rgb(196, 81, 60);
+}
+
+input:focus {
+  background-color: lightgray;
+  outline: 0;
+}
+/*Button hinzufügen*/
+input[type="submit"] {
+  border-radius: 2px;
+  border: 0;
+  background-color: #d35400;
+  color: white;
+}
+
+input[type="submit"]:hover {
+  background-color: #722f02;
+}
+
+input[type="submit"]:focus {
+  background-color: #793202;
+}
+
+fieldset {
+  border: none;
+  border-top: 1px solid rgb(248, 197, 165);
+  padding: 5px;
+  margin-bottom: 5px;
+}
+
+legend {
+  border-top: 0;
+  border-left: 1px solid slategrey;
+  border-right: 1px solid slategrey;
+  padding: 5px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 0.7em;
+}
+
+#suchform {
+  margin-top: 100px;
+}
+
+.required:after {
+  content: "*";
+  color: rgb(153, 32, 11);
+}
+
+textarea,
+select {
+  width: 100%;
+  max-width: 600px;
+  font-size: 16px;
+  padding: 8px;
+  margin-top: 5px;
+}
+button {
+  background-color: #d35400;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #722f02;
+}
+/* Nur Formularfelder etwas größer */
+input, textarea, select {
+  font-size: 15px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="time"],
+textarea,
+select {
+  width: 320px;        /* vorher “auto”, jetzt etwas breiter */
+}
+textarea {
+  height: 90px;        /* etwas höher */
+}
+button[type="submit"]{
+  font-size: 14px;
+  padding: 6px 12px;
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <title>Liste der abonnierten Podcasts</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/forms.css" />
+    <link rel="stylesheet" href="assets/css/flex.css" />
+  </head>
+
+  <body>
+    <header>
+      <img
+        id="logo"
+        src="assets/img/Taw Podcast.png"
+        width="100"
+        height="100"
+        alt=""
+      />
+      <h1>TAWAKKUL – Für Herz & Seele</h1>
+    </header>
+
+    <nav class="nav">
+      <a href="index.html">Abonnierte Podcasts</a>
+      <a href="index2.html">Abonnierte Podcasts (Kacheln)</a>
+      <a href="newPodcast.html">Podcast hinzufügen</a>
+      
+
+      <div class="dropdown">
+        <button class="dropbtn" type="button">Details ▾</button>
+        <div class="dropdown-content">
+          <a href="podcast.html">Details zu einem beliebigen Podcast</a>
+          <a href="episode.html">Details zu einer beliebigen Episode</a>
+        </div>
+      </div>
+    </nav>
+
+    <div id="maincontainer">
+      <main>
+        <form action="https://www.google.com/search" method="get">
+          <fieldset>
+            <legend>Podcast-Suche</legend>
+            <label class="required">
+              Titel:
+              <input name="q" maxlength="100" pattern="[A-Z].*" required />
+            </label>
+            <input type="submit" value="Finden" />
+          </fieldset>
+        </form>
+
+        <h2>Meine Podcasts</h2>
+
+        <ul class="podcast-list">
+          <li class="podcast-item">
+            <a class="podcast-link" href="podcast.html">
+              <img
+                class="podcast-cover"
+                src="assets/img/Fanjan Logo.webp"
+                alt="Cover: Fanjan"
+              />
+              <div class="podcast-info">
+                <h3 class="podcast-title">Fanjan</h3>
+                <p class="podcast-meta">276 Episoden</p>
+              </div>
+            </a>
+          </li>
+
+          <li class="podcast-item">
+            <a class="podcast-link" href="podcast.html">
+              <img
+                class="podcast-cover"
+                src="assets/img/Fahim Podcast .png"
+                alt="Cover: Fahim"
+              />
+              <div class="podcast-info">
+                <h3 class="podcast-title">Fahim</h3>
+                <p class="podcast-meta">80 Episoden</p>
+              </div>
+            </a>
+          </li>
+
+          <li class="podcast-item">
+            <a class="podcast-link" href="podcast.html">
+              <img
+                class="podcast-cover"
+                src="assets/img/Suhub Logo.png"
+                alt="Cover: Muftatah Turuq"
+              />
+              <div class="podcast-info">
+                <h3 class="podcast-title">Muftatah Turuq</h3>
+                <p class="podcast-meta">45 Episoden</p>
+              </div>
+            </a>
+          </li>
+
+          <li class="podcast-item">
+            <a class="podcast-link" href="podcast.html">
+              <img
+                class="podcast-cover"
+                src="assets/img/Musuades logo.png"
+                alt="Cover: Musawwadah"
+              />
+              <div class="podcast-info">
+                <h3 class="podcast-title">Musawwadah</h3>
+                <p class="podcast-meta">32 Episoden</p>
+              </div>
+            </a>
+          </li>
+
+          <li class="podcast-item">
+            <a class="podcast-link" href="podcast.html">
+              <img
+                class="podcast-cover"
+                src="assets/img/FR Logo.png"
+                alt="Cover: Feiner Regen"
+              />
+              <div class="podcast-info">
+                <h3 class="podcast-title">Feiner Regen</h3>
+                <p class="podcast-meta">52 Episoden</p>
+              </div>
+            </a>
+          </li>
+
+          <li class="podcast-item">
+            <a class="podcast-link" href="podcast.html">
+              <img
+                class="podcast-cover"
+                src="assets/img/Kher Logo.png"
+                alt="Cover: Der beste Begleiter"
+              />
+              <div class="podcast-info">
+                <h3 class="podcast-title">Der beste Begleiter</h3>
+                <p class="podcast-meta">337 Episoden</p>
+              </div>
+            </a>
+          </li>
+
+          <li class="podcast-item">
+            <a class="podcast-link" href="podcast.html">
+              <img
+                class="podcast-cover"
+                src="assets/img/Geschichte Logo.png"
+                alt="Cover: Fragt die Geschichte"
+              />
+              <div class="podcast-info">
+                <h3 class="podcast-title">Fragt die Geschichte</h3>
+                <p class="podcast-meta">361 Episoden</p>
+              </div>
+            </a>
+          </li>
+
+          <li class="podcast-item">
+            <a class="podcast-link" href="podcast.html">
+              <img
+                class="podcast-cover"
+                src="assets/img/Erfolgreich logo.png"
+                alt="Cover: Erfolgreich ist, wer seine Seele reinigt"
+              />
+              <div class="podcast-info">
+                <h3 class="podcast-title">
+                  Erfolgreich ist, wer seine Seele reinigt
+                </h3>
+                <p class="podcast-meta">121 Episoden</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+
+        <h2>Neueste Episoden</h2>
+
+        <div class="episode-list">
+          <a href="episode.html" class="episode-card">
+            <img src="assets/img/Fanjan Logo.webp" alt="Fanjan Episode" />
+            <p class="episode-date">02.02.2026</p>
+            <p class="episode-podcast">Fanjan</p>
+            <p class="episode-title">Wie KI Jobs verändert</p>
+          </a>
+
+          <a href="episode.html" class="episode-card">
+            <img
+              src="assets/img/Fahim Podcast .png"
+              alt="Fahim Episode"
+            />
+            <p class="episode-date">06.02.2026</p>
+            <p class="episode-podcast">Fahim</p>
+            <p class="episode-title">Quran im Alltag umsetzen</p>
+          </a>
+
+          <a href="episode.html" class="episode-card">
+            <img
+              src="assets/img/Musuades logo.png"
+              alt="Musawwadeh Episode"
+            />
+            <p class="episode-date">02.02.2026</p>
+            <p class="episode-podcast">Musawwadeh</p>
+            <p class="episode-title">Gedanken über persönliche Entwicklung</p>
+          </a>
+        </div>
+
+        <section class="about-portal">
+          <h2>Über unser Podcast-Portal</h2>
+          <p>
+            TAWAKKUL – Für Herz & Seele ist ein Podcast-Portal für inspirierende
+            Inhalte rund um Glauben, persönliches Wachstum und gesellschaftliche
+            Themen. Hier findest du ausgewählte Podcasts, spannende Episoden und
+            wertvolle Impulse für den Alltag. Nutzer können Podcasts entdecken,
+            abonnieren und jederzeit anhören.
+          </p>
+
+          <h3>Podcasts entdecken und verstehen</h3>
+          <p>
+            Auf unserer Plattform findest du verschiedene Podcasts zu Themen wie
+            Spiritualität, persönliche Entwicklung, Gesellschaft und Wissen. Unsere
+            Inhalte helfen dir, neue Perspektiven zu gewinnen und dein Wissen zu
+            erweitern. Die übersichtlichen Kategorien ermöglichen einen schnellen
+            Zugang zu interessanten Episoden.
+          </p>
+
+          <h3>Wissen und Inspiration für den Alltag</h3>
+          <p>
+            Unsere Podcasts bieten wertvolle Einblicke in Lebensfragen, persönliche
+            Entwicklung und religiöse Werte. Die Episoden unterstützen dich dabei,
+            neue Denkweisen zu entwickeln und positive Veränderungen im Alltag
+            umzusetzen.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <small>
+        Podcast-Cover: Fanjan —
+        <a href="https://thmanyah.com/podcasts/fnjan" target="_blank"
+          >Quelle: Thmanyah</a
+        >
+        | Fahim —
+        <a
+          href="https://podcasts.apple.com/gb/podcast/%D9%81%D8%A7%D9%87%D9%85/id1657745574"
+          target="_blank"
+          >Quelle: Fahim Podcast</a
+        >
+        — nur für Lern- und Projektzwecke verwendet.
+      </small>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

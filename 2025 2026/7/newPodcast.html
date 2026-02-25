@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <title>Neuen Podcast hinzufügen</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/forms.css" />
+    <link rel="stylesheet" href="assets/css/grid.css" />
+  </head>
+  <body>
+    <header>
+      <img
+        id="logo"
+        src="https://live.staticflickr.com/89/276380754_3645af7cbe_b.jpg"
+        width="100"
+        height="100"
+        alt=""
+      />
+      <h1>Podcast-App</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Abonnierte Podcasts</a>
+      <a href="index2.html">Abonnierte Podcasts (Kacheln)</a>
+      <a href="podcast.html">Details zum Podcast</a>
+      <a href="episode.html">Details zur Episode</a>
+      <a href="newPodcast.html">Podcast hinzufügen</a>
+    </nav>
+
+    <main>
+      <h2>Neuen Podcast hinzufügen</h2>
+      <form
+        method="post"
+        action="https://edu.inf.fh-dortmund.de/podcastService/testCreatePodcast.php"
+      >
+        <fieldset>
+          <legend>Podcast-Informationen</legend>
+          <p>
+            <label class="required"
+              >Titel:
+              <input
+                name="pctitle"
+                maxlength="100"
+                pattern="[A-Z].*"
+                placeholder="z.B. Working Draft"
+                required
+              />
+            </label>
+          </p>
+          <p>
+            <label>
+              Kategorien:<br />
+              <!-- Nutzung von Checkboxen ist ebenfalls möglich -->
+              <select name="pccategories" multiple>
+                <option value="webtech">Web-Entwicklung</option>
+                <option value="science">Wissenschaft</option>
+                <option value="politics">Politik</option>
+              </select>
+            </label>
+          </p>
+          <p>
+            <label
+              >Beschreibung:<br />
+              <textarea
+                cols="50"
+                rows="10"
+                name="pcdescription"
+                maxlength="500"
+                placeholder="Dieser Podcast behandelt..."
+              ></textarea>
+            </label>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Verantwortliche Personen</legend>
+          <p>
+            <label
+              >Autoren:
+              <input
+                name="pcauthors"
+                pattern="[^,]+(,[^,]+)*[^,]"
+                placeholder="z.B. Yi Jie Jen,Anke Schmidt"
+            /></label>
+          </p>
+          <p>
+            <label class="required"
+              >Besitzer*in - Name:
+              <input
+                name="pcownername"
+                placeholder="z.B. Zainab Nasira Attia"
+                required
+              />
+            </label>
+          </p>
+          <p>
+            <label class="required"
+              >Besitzer*in - E-Mail:
+              <input
+                type="email"
+                name="pcowneremail"
+                placeholder="z.B. zainab@attia.com"
+                required
+              />
+            </label>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Letztes Update</legend>
+          <p>
+            <label class="required"
+              >Datum:
+              <input
+                type="date"
+                name="pclastupdatedate"
+                min="2000-01-01"
+                required
+              />
+            </label>
+            <label class="required"
+              >Uhrzeit:
+              <input type="time" name="pclastupdatetime" required />
+            </label>
+          </p>
+        </fieldset>
+        <p>
+          <input type="submit" value="Hinzufügen" />
+        </p>
+      </form>
+    </main>
+
+    <aside>
+      <h3>Neueste Episoden</h3>
+      <ul>
+        <li>
+          <strong>30.09.2022:</strong> <em>Die Wochendämmerung</em> -
+          Mobilisierung in Russland, Proteste im Iran, Gaspreisbremse hier und
+          Volksabstimmung in Kuba
+        </li>
+        <li>
+          <strong>20.09.2022:</strong> <em>Working Draft</em> - Working Draft -
+          Revision 541: Warum Rust?
+        </li>
+      </ul>
+    </aside>
+
+    <footer>
+      <small
+        >© by Jörg Svensson |
+        <a href="https://www.flickr.com/photos/36642717@N00/276380754"
+          >"podcaster_logo"</a
+        >
+        by
+        <a href="https://www.flickr.com/photos/36642717@N00"
+          >Adriano Gasparri</a
+        >
+        is licensed under
+        <a
+          href="https://creativecommons.org/licenses/by-sa/2.0/?ref=ccsearch&atype=html"
+          >CC BY-SA 2.0</a
+        ></small
+      >
+    </footer>
+  </body>
+</html>

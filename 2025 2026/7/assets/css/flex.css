@@ -1,0 +1,25 @@
+#maincontainer {
+  display: flex;
+}
+
+main {
+  flex: 4 1 70%;
+}
+
+aside {
+  flex: 1 2 30%;
+}
+
+@media screen and (max-width: 768px) {
+  #maincontainer {
+    flex-direction: column;
+  }
+
+  main {
+    flex: 1 1 100%;
+  }
+
+  aside {
+    flex: 1;
+  }
+}
